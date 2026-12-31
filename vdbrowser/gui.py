@@ -914,7 +914,8 @@ class App(tk.Tk):
                             "文件系统：NTFS、FAT、exFAT、ext2/3/4、XFS、HFS+、APFS、UFS、ISO9660、"
                             "LVM2。\n\n损坏的映像以尽力而为方式读取：无法读取的"
                             "区域用零填充，并记录在问题日志中。\n\n"
-                            "文件系统支持由 The Sleuth Kit (pytsk3) 提供。")
+                            "文件系统支持由 The Sleuth Kit (pytsk3) 提供。\n\n"
+                            "汉化：吕了了 20261230 https://lvlele.top")
 
 
 # ---------------------------------------------------------------------------
